@@ -1,0 +1,8 @@
+{
+  "name": "Remix SAFCO WEIGHING",
+  "description": "Sistema de pesagem e controle operacional da SAFCO (South American Fruit Company) e linha Mais Papaya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
